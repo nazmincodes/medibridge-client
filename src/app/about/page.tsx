@@ -1,3 +1,4 @@
+import { connection } from "next/server";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -20,6 +21,7 @@ import { PartnerClinicsSection } from "@/components/about/partner-clinics";
 import { getPublicClinics } from "@/lib/public-data";
 
 export const metadata: Metadata = {
+
   title: "About MediBridge | Our Mission & Vision",
   description:
     "Learn about MediBridge, our healthcare mission, clinical standards, and medical center network.",
@@ -71,6 +73,7 @@ const advisoryAreas = [
 ];
 
 export default async function AboutPage() {
+  await connection();
   const clinics = await getPublicClinics();
 
   return (

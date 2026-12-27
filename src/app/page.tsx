@@ -1,4 +1,4 @@
-
+import { connection } from "next/server";
 import { FeaturedDoctorsSection } from "@/components/home/featured-doctors-section";
 import { DepartmentsSection } from "@/components/home/departments-section";
 import { HowItWorksSection } from "@/components/home/how-it-works";
@@ -14,6 +14,7 @@ import {
 import HeroSection from "@/components/home/hero-section";
 
 export default async function HomePage() {
+    await connection();
   const [
     departments,
     featuredDoctors,
