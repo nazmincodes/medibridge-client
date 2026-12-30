@@ -6,7 +6,7 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/api/:path*",
-        destination: "https://medibridge-server-vo6q.onrender.com/api/:path*",
+       destination: "https://medibridge-server-gamma.vercel.app/api/:path*",
       },
     ];
   },
