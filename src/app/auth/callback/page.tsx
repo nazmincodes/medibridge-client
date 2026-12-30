@@ -44,7 +44,7 @@ export default function AuthCallbackPage() {
 
         toast.success(`Welcome to MediBridge, ${user.name}!`);
 
-        router.replace(dashboardPath);
+        window.location.replace(dashboardPath);
         router.refresh();
 
       } catch (error) {

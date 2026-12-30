@@ -97,9 +97,7 @@ export default function LoginForm() {
 
       toast.success(`Welcome back, ${user.name}!`);
 
-      router.replace(dashboardPath);
-      router.refresh();
-
+            window.location.assign(dashboardPath);
     } catch (error) {
       console.error("Login error:", error);
 
