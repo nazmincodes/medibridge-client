@@ -82,8 +82,8 @@ export async function loginWithEmail(
 export async function loginWithGoogle() {
   return authClient.signIn.social({
     provider: "google",
-    callbackURL: "/auth/callback",
-    errorCallbackURL: "/login",
+       callbackURL: `${window.location.origin}/auth/callback`,
+    errorCallbackURL: `${window.location.origin}/login`,
   });
 }
 
